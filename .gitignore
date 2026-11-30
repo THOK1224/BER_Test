@@ -1,0 +1,84 @@
+# ------------------------------------------------
+# 白名单：默认全部忽略，再按需放行
+# ------------------------------------------------
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+
+# docs：只放行 SPEC 和 LOG（原理图、协议、模块资料等不入库）
+!/docs/
+/docs/*
+!/docs/LOG.md
+!/docs/SPEC.md
+
+# software：只放行应用源码和 BSP
+!/software/
+/software/*
+!/software/BertTest/
+/software/BertTest/*
+!/software/BertTest/source/
+!/software/BertTest_bsp/
+
+# ------------------------------------------------
+# 构建目录
+# ------------------------------------------------
+build/
+cmake-build-*/
+Debug/
+Release/
+out/
+obj/
+BerTest_download/
+
+# ------------------------------------------------
+# CMake / Ninja 生成文件
+# ------------------------------------------------
+CMakePresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+install_manifest.txt
+Testing/
+Makefile
+build.ninja
+.ninja_log
+.ninja_deps
+*.ninja
+
+# ------------------------------------------------
+# 常见编译与链接产物
+# ------------------------------------------------
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.elf
+*.axf
+*.map
+*.hex
+*.bin
+*.lst
+*.objdump
+
+# ------------------------------------------------
+# IDE / 编辑器配置
+# ------------------------------------------------
+.idea/
+.vscode/
+.settings/
+.metadata/
+*.code-workspace
+
+# STM32CubeIDE / CubeMX 本地工程文件
+.project
+.cproject
+
+# ------------------------------------------------
+# 系统垃圾文件
+# ------------------------------------------------
+.DS_Store
+Thumbs.db
